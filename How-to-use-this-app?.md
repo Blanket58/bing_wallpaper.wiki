@@ -1,5 +1,3 @@
-### Welcome to the bing_wallpaper wiki!
-
 ### Note that this app is only designed for Windows platform.
 
 * First step:
