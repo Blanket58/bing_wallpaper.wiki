@@ -12,7 +12,7 @@
 
 * Third step:
 
-  Open the batch file 'run.bat',it will randomly crawls down a picture and set it to be your desktop wallpaper.
+  Open the batch file 'run.bat',it will randomly crawl down a picture and set it to be your desktop wallpaper.
 
 * Last step:
 
