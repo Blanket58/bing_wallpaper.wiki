@@ -6,7 +6,7 @@
 
 * Second step:
 
-  Add the absolute path of the folder 'lib' under your installation directory of R to the system environment variable 'path';
+  Add the absolute path of the folder 'bin' under your installation directory of R to the system environment variable 'path';
 
   Add the absolute path of your installation directory of python to the system environment variable 'path'.
 
